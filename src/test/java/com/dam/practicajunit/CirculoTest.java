@@ -27,4 +27,10 @@ public class CirculoTest {
         c.setRadio(10);
         assertEquals(10, c.getRadio());
     }
+    
+    @Test
+    public void testCalcularArea() {
+    Circulo c = new Circulo(1);
+    assertEquals(Math.PI, c.calcularArea(), 0.0);
+}
 }
