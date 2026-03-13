@@ -33,4 +33,10 @@ public class CirculoTest {
     Circulo c = new Circulo(1);
     assertEquals(Math.PI, c.calcularArea(), 0.0);
 }
+    
+    @Test
+    public void testCalcularPerimetro() {
+    Circulo c = new Circulo(2);
+    assertEquals(2 * Math.PI * 2, c.calcularPerimetro(), 0.01);
+}
 }
