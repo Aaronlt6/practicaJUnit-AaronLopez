@@ -39,4 +39,10 @@ public class CirculoTest {
     Circulo c = new Circulo(2);
     assertEquals(2 * Math.PI * 2, c.calcularPerimetro(), 0.01);
 }
+    
+    @Test
+    public void testMostrarRadio() {
+    Circulo c = new Circulo(4);
+    assertEquals(4, c.getRadio());
+}
 }
