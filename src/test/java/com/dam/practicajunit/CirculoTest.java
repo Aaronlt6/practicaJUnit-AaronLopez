@@ -45,4 +45,14 @@ public class CirculoTest {
     Circulo c = new Circulo(4);
     assertEquals(4, c.getRadio());
 }
+    
+    @Test
+    public void testMayorCirculo() {
+    Circulo c1 = new Circulo(8);
+    Circulo c2 = new Circulo(4);
+
+    Circulo mayor = Circulo.mayorCirculo(c1, c2);
+
+    assertEquals(c1, mayor);
+}
 }
