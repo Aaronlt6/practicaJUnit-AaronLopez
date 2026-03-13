@@ -20,4 +20,11 @@ public class CirculoTest {
         Circulo c = new Circulo(5);
         assertEquals(5, c.getRadio());
     }
+
+    @Test
+    public void testSetRadio() {
+        Circulo c = new Circulo();
+        c.setRadio(10);
+        assertEquals(10, c.getRadio());
+    }
 }
